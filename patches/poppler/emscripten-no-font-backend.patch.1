@@ -1,0 +1,11 @@
+--- a/config.h
++++ b/config.h
+@@ -134,6 +134,8 @@
+ #elif defined (_WIN32)
+ /* Use win32 font configuration backend */
+ #define WITH_FONTCONFIGURATION_WIN32 1
++#elif defined (__EMSCRIPTEN__)
++/* Colpan: no font backend in the browser */
+ #elif defined (__ANDROID__)
+ /* Use android font configuration backend */
+ #define WITH_FONTCONFIGURATION_ANDROID 1
